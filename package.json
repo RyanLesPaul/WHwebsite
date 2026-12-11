@@ -1,0 +1,17 @@
+{
+  "name": "walter-hughes-provisions",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "start": "node tools/serve.mjs",
+    "check": "node --check scripts.js && node --check tools/build.mjs && node --check tools/serve.mjs",
+    "test": "node --test tests/content.test.mjs",
+    "test:browser": "playwright test"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.11.0",
+    "@playwright/test": "^1.58.0"
+  }
+}
